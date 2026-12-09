@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 /**
- * main - Entry point for the Simple Calculator skeleton
+ * main - Entry point for the Simple Calculator
  *
  * Return: Always 0 (Success)
  */
@@ -27,6 +27,10 @@ int main(void)
 		{
 			printf("Bye!\n");
 			break;
+		}
+		else if (choice < 0 || choice > 4)
+		{
+			printf("Invalid choice\n");
 		}
 	}
 
