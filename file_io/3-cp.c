@@ -17,7 +17,7 @@ void close_fd(int fd)
 }
 
 /**
- * copy_content - reads from fd_from and writes to fd_to using a 1024-byte buffer
+ * copy_content - copies content from fd_from to fd_to
  * @fd_from: source file descriptor
  * @fd_to: destination file descriptor
  * @from: source filename (for error messages)
